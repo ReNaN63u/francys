@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de aluno</h1>
+
+        <form>
+            <div class="nome">
+                <label>Nome completo: </label>
+                <input type="text" name="nome">
+            </div>
+
+            <div class="cpf">
+                <label>CPF: </label>
+                <input type="number" name="cpf">
+            </div>
+
+            <div class="data_nascimento">
+                <label>Data de nascimento: </label>
+                <input type="date" name="data_nascimento">
+            </div>
+
+            <div class="telefone">
+                <label>Telefone: </label>
+                <input type="number" name="telefone">
+            </div>
+
+            <div class="plano">
+                <label>Plano</label>
+                <select name="sexo">
+                    <option value="">Selecione</option>
+                    <option value="1">Mensal</option>
+                    <option value="2">Trimestral</option>
+                    <option value="3">Anual</option>
+                </select>
+            </div>
+
+            <button type="submit">Cadastrar aluno</button>
+        </form>
+    </div>
+ 
+</body>
+</html>

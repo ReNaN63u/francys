@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+   
+        <div class="container">
+        <h1>Cadastro de consultas</h1>
+
+        <form>
+
+            <div class="data_consulta">
+                <label>Data da consulta</label>
+                <input type="date" name="data_consulta">
+            </div>
+
+            <div class="especialidade">
+                <label>Especialidade</label>
+                <select name="especialidade">
+                    <option value="">Selecione</option>
+                    <option value="M">Cardiologista</option>
+                    <option value="F">Oftalmologista</option>
+                </select>
+            </div>
+
+            <div class="nome_medico">
+                <label>Médico</label>
+                <select name="sexo">
+                    <option value="">Selecione</option>
+                    <option value="M">Dr. Murilo</option>
+                    <option value="F">Dra. Nicole</option>
+                </select>
+            </div>
+
+            <div class="paciente">
+                <label>Nome do paciente: </label>
+                <input type="text" name="paciente">
+            </div>
+
+
+            <button type="submit">Marcar consulta</button>
+        </form>        
+    </div>
+
+</body>
+</html>

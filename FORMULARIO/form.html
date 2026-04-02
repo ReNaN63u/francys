@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de estudantes</h1>
+
+        <form action="salvar.php" method="post">
+            <div class="nome">
+                <label>Nome completo: </label>
+                <input type="text" name="nome">
+            </div>
+
+            <div class="cpf">
+                <label>CPF: </label>
+                <input type="number" name="cpf">
+            </div>
+
+            <div class="genero">
+                <label>Sexo</label>
+                <select name="sexo">
+                    <option value="">Selecione</option>
+                    <option value="M">Masculino</option>
+                    <option value="F">Feminino</option>
+                </select>
+            </div>
+
+            <div class="telefone">
+                <label>Telefone: </label>
+                <input type="number" name="telefone">
+            </div>
+
+            <div class="email">
+                <label>E-mail: </label>
+                <input type="email" name="email">
+            </div>
+
+            <div class="endereco">
+                <label>Endereço: </label>
+                <input type="text" name="endereco">
+            </div>
+
+            <div class="nome_responsavel">
+                <label>Nome do responsável: </label>
+                <input type="text" name="nome_responsavel">
+            </div>
+
+            <div class="telefone_responsavel">
+                <label>Telefone do responsável: </label>
+                <input type="number" name="telefone_responsavel">
+            </div>
+
+            <div class="serie">
+                <label>Série: </label>
+                <input type="text" name="serie">
+            </div>
+
+            <button type="submit">Cadastrar aluno</button>
+        </form>
+    </div>
+
+    
+</body>
+</html>
